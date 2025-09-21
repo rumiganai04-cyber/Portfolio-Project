@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <div class="logo">Your Name</div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="section">
+    <h1>My Projects</h1>
+    <div class="projects-grid">
+      <div class="project-card">
+        <img src="images/project1.png" alt="Project 3">
+        <h3>Banana Leaf Disease Detection</h3>
+        <p>AI model to detect banana leaf diseases using CNN.</p>
+      </div>
+      <div class="project-card">
+        <img src="images/project2.png" alt="Project 1">
+        <h3>Calculator</h3>
+        <p>A basic calculator using CSS, HTML, and JavaScript.</p>
+      </div>
+    </div>
+  </div>
+
+ <footer>
+    <h3 style="margin:5px 0; font-size:20px;">Rumi Ganai</h3>
+  <p style="margin:5px 0;">Aspiring Software Developer | Fresher</p>
+  </footer>
+
+  <script>
+    document.querySelectorAll("nav ul li a").forEach(link => {
+      if (link.href === window.location.href) link.classList.add("active");
+    });
+  </script>
+</body>
+</html>

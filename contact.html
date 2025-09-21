@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <div class="logo">Your Name</div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="section">
+    <h1>Contact Me</h1>
+    <div class="contact-section">
+      <p>📧 Email: <a href="mailto:rumiganai04@gmail.com">rumiganai04@gmail.com</a></p>
+      <p>📱 Phone: +91 7872630840</p>
+      <p>🌐 LinkedIn: <a href="https://www.linkedin.com/in/rumi-ganai/" target="_blank">www.linkedin.com/in/rumi-ganai</a></p>
+      <p>💻 GitHub: <a href="#">https://github.com/rumiganai04-cyber</a></p>
+    </div>
+  </div>
+
+  <footer>
+    <h3 style="margin:5px 0; font-size:20px;">Rumi Ganai</h3>
+  <p style="margin:5px 0;">Aspiring Software Developer | Fresher</p>
+  </footer>
+
+  <script>
+    document.querySelectorAll("nav ul li a").forEach(link => {
+      if (link.href === window.location.href) link.classList.add("active");
+    });
+  </script>
+</body>
+</html>

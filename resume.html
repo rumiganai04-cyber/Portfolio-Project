@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">Rumi Ganai</div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="section">
+    <h1>My Resume</h1>
+    <div class="resume-section">
+      <a href="bwubca23445_Rumi_Ganai.pdf" target="_blank">📄 View My Resume (PDF)</a>
+    </div>
+  </div>
+
+  <footer>
+    <h3 style="margin:5px 0; font-size:20px;">Rumi Ganai</h3>
+  <p style="margin:5px 0;">Aspiring Software Developer | Fresher</p>
+  </footer>
+
+  <script>
+    document.querySelectorAll("nav ul li a").forEach(link => {
+      if (link.href === window.location.href) link.classList.add("active");
+    });
+  </script>
+</body>
+</html>

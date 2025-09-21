@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skills</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <div class="logo">Rumi Ganai</div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="section">
+    <h1>My Skills</h1>
+    <div class="skills-grid">
+      <div class="skill-card">💻 HTML & CSS</div>
+      <div class="skill-card">⚙️ JavaScript</div>
+      <div class="skill-card">⚛ React JS</div>
+      <div class="skill-card">🗄 MySQL</div>
+      <div class="skill-card">☕ Java</div>
+      <div class="skill-card">📘 C Programming</div>
+      <div class="skill-card">🧮 DSA</div>
+      <div class="skill-card">🐍 Python</div>
+    </div>
+  </div>
+
+  <footer>
+    <h3 style="margin:5px 0; font-size:20px;">Rumi Ganai</h3>
+  <p style="margin:5px 0;">Aspiring Software Developer | Fresher</p>
+  </footer>
+
+  <script>
+    document.querySelectorAll("nav ul li a").forEach(link => {
+      if (link.href === window.location.href) link.classList.add("active");
+    });
+  </script>
+</body>
+</html>
